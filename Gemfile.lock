@@ -170,7 +170,8 @@ GEM
     httpclient (2.8.3)
     jmespath (1.6.2)
     json (2.3.1)
-    jwt (2.2.2)
+    jwt (2.10.3)
+      base64
     kramdown (2.3.1)
       rexml
     kramdown-parser-gfm (1.1.0)
